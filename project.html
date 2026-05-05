@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="project.css">
+  <script src="project.js"></script>
+ 
+</head>
+<body>
+  
+  <div class="container">
+
+    <h1>💰 Expense Tracker</h1>
+
+    <h3>Balance</h3>
+    <h2 id="balance">0.00</h2>
+
+    <div class="summary">
+      <div>
+        <h4>Income</h4>
+        <p id="income">0.00</p>
+      </div>
+
+      <div>
+        <h4>Expense</h4>
+        <p id="expense">0.00</p>
+      </div>
+    </div>
+
+    <h3>History</h3>
+    <ul id="list"></ul>
+
+    <h3>Add Transaction</h3>
+
+    <form id="form">
+      <input type="text" id="text" placeholder="Description" required>
+      <input type="number" id="amount" placeholder="+ income / - expense" required>
+      <button type="submit">Add</button>
+      <button id="logoutBtn">Logout</button>
+    </form>
+
+  </div>
+
+  
+ 
+</body>
+</html>

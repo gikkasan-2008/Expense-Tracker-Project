@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+
+<style>
+
+
+
+body {
+    background: rgb(9, 0, 49)
+}
+
+
+.box {
+    width:250px;
+    margin: 50px auto;
+    background: rgb(119, 116, 116);
+    padding: 150px;
+    border-radius: 30px;
+    box-shadow: 0 0 50px rgb(0, 153, 255);
+}
+
+
+input, button {
+    width: 95%;
+    padding: 20px;
+    margin: 25px 0;
+    font-size:large;
+}
+
+
+button {
+    background: #3B82F6;
+    color: rgb(0, 0, 0);
+    border: none;
+    cursor:pointer;
+    transition: 0.3;
+    font-size:15px;
+}
+
+
+button:hover {
+     background-color: rgb(29, 17, 204);
+     color: rgb(0, 255, 42);
+     transform: translate(2px);
+}
+
+
+.error {
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+
+.box2 {
+   color: rgb(89, 255, 230);
+   font-size: 25px;
+}
+
+
+</style>
+ 
+ <!-- java -->
+<script>
+function login() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if (user === "gikkasan" && pass === "2008") {
+        localStorage.setItem("loggedIn", "true");
+        window.location.href = "project.html";
+    } else {
+        document.getElementById("error").innerText =
+        "Invalid username or password!";
+    }
+
+}
+
+</script>
+
+
+
+</head>
+
+<!-- html -->
+<body>
+
+    <div class="box2"><center><h3><b> Welcome to My Expense Tracker </b></h3></center></div> 
+
+
+<div class="box">
+    <h2>Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+   
+        <button type="button" onclick="login()">Login</button>
+    </a>
+
+    <p class="error" id="error"></p>
+</div>
+
+
+</body>
+</html>

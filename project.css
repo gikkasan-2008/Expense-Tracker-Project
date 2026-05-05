@@ -1,0 +1,93 @@
+  /* login background color */
+body {
+  background: rgb(9, 0, 49) ;
+  display:flex;
+  justify-content: center;
+}
+
+/* expense tracker box color */
+.container {
+  
+  background: rgb(132, 144, 146);
+  padding: 120px;
+  margin-top: 25px;
+  border-radius: 50px;
+  box-shadow:0 0 50px rgba(0, 89, 255, 0.884);
+}
+
+/* cading center */
+h1 {
+  text-align: center;
+
+}
+
+/* income/expense amount */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  font-size: larger;
+}
+
+#income {
+  color: green;
+  font-size:30px;
+}
+
+#expense {
+  color: red;
+  font-size:30px;
+}
+
+ul {
+  list-style: none;
+  font-size:30px;
+}
+
+/* history box */
+li {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px;
+  background: #464b4b;
+  border-left: 5px solid;
+ 
+}
+
+li.income {
+  border-color: green;
+}
+
+li.expense {
+  border-color: red;
+}
+
+
+/* Add Transaction box */
+form {
+  display:flex;
+  flex-direction: column;
+  align-items: center;;
+
+}
+
+/* add & logout buttons */
+button {
+  width: 100%;
+  padding: 10px;
+  background: rgba(39, 42, 216, 0.767);
+  margin-top: 10px;
+  cursor:pointer;
+  
+}
+
+.delete-btn {
+  background: rgb(241, 7, 7);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  
+}
